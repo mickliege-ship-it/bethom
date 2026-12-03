@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- ===== Réglages de base ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== Métadonnées (titre de l'onglet + description pour Google) ===== -->
+    <title>BeThom - Thomas, graphiste freelance</title>
+    <meta name="description"
+        content="Thomas, graphiste freelance : identité visuelle, design d'interfaces et illustration. Découvrez mes articles, mes travaux et contactez-moi.">
+    <meta name="author" content="Thomas">
+
+    <!-- ===== Favicon (icône de l'onglet) ===== -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <!-- ===== Police Heebo (Google Fonts) ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- ===== Feuille de style ===== -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- ===== Script du menu mobile ("defer" : lancé après le chargement de la page) ===== -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Lien d'évitement : permet aux utilisateurs du clavier d'aller directement au contenu -->
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header class="entete">
+        <a class="logo" href="#accueil">BeThom</a>
+
+        <!-- Bouton du menu mobile (affiché seulement sur petit écran grâce au CSS) -->
+        <button class="menu-bouton" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+            aria-controls="menu-principal">
+            <span class="menu-bouton-barre"></span>
+            <span class="menu-bouton-barre"></span>
+            <span class="menu-bouton-barre"></span>
+        </button>
+
+        <nav aria-label="Menu principal">
+            <ul class="menu" id="menu-principal">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#articles">Blog</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main id="contenu">
+
+        <!-- ===== Section 1 : Héros (présentation) ===== -->
+        <section class="heros" id="accueil">
+            <div class="heros-texte">
+                <!-- Le seul h1 de la page -->
+                <h1><span lang="en">Hi</span>, Je suis Thomas, Graphiste</h1>
+                <p>
+                    Passionné par le code et le design, j'aide les entreprises et les créateurs à développer
+                    des sites modernes, performants et adaptés à leurs besoins. Mon objectif est de transformer
+                    vos idées en expériences numériques fluides et efficaces.
+                </p>
+                <!-- "download" : le navigateur télécharge le PDF au lieu de l'ouvrir -->
+                <a class="bouton" href="documents/cv-thomas.pdf" download>Télécharger mon CV</a>
+            </div>
+
+            <img class="heros-photo" src="images/photo-thomas.webp"
+                alt="Portrait de Thomas, souriant, portant une casquette">
+        </section>
+
+        <!-- ===== Section 2 : Articles récents ===== -->
+        <section class="articles" id="articles">
+            <div class="articles-entete">
+                <h2>Articles récents</h2>
+                <a class="lien-voir-tout" href="#articles">Voir tout</a>
+            </div>
+
+            <div class="articles-grille">
+                <!-- Carte article 1 -->
+                <article class="carte">
+                    <h3>Créer un design system à partir de zéro</h3>
+                    <p class="carte-infos">
+                        <time datetime="2020-02-12">12 févr. 2020</time>
+                        <span class="separateur" aria-hidden="true">|</span>
+                        Design, Pattern
+                    </p>
+                    <p>
+                        Dans cet article, je partage mon approche pour mettre en place un design system clair et
+                        efficace, afin de garantir la cohérence visuelle d'un projet digital.
+                    </p>
+                </article>
+
+                <!-- Carte article 2 -->
+                <article class="carte">
+                    <h3>Créer des icônes pixel perfect dans Figma</h3>
+                    <p class="carte-infos">
+                        <time datetime="2020-02-12">12 févr. 2020</time>
+                        <span class="separateur" aria-hidden="true">|</span>
+                        Figma, Icon Design
+                    </p>
+                    <p>
+                        Découvrez mes techniques pour concevoir des icônes nettes et précises dans Figma, adaptées
+                        aussi bien au web qu'aux applications mobiles.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== Section 3 : Travaux en vedette ===== -->
+        <section class="travaux" id="portfolio">
+            <h2>Travaux en vedette</h2>
+
+            <!-- Travail 1 -->
+            <article class="travail">
+                <img src="images/travail-tableaux-de-bord.webp"
+                    alt="Interface sombre d'un tableau de bord avec menu latéral et graphiques" loading="lazy">
+                <div class="travail-texte">
+                    <h3>Design de tableaux de bord</h3>
+                    <p class="travail-infos">
+                        <span class="badge">2020</span>
+                        <span class="categorie">Dashboard</span>
+                    </p>
+                    <p>
+                        Un projet de conception d'interface utilisateur pour une plateforme de gestion. L'objectif
+                        était de proposer un tableau de bord intuitif et esthétique.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Travail 2 -->
+            <article class="travail">
+                <img src="images/travail-portraits-2020.webp"
+                    alt="Illustration d'une femme aux cheveux violets et à la fleur orange sur fond pêche"
+                    loading="lazy">
+                <div class="travail-texte">
+                    <h3>Portraits vibrants de 2020</h3>
+                    <p class="travail-infos">
+                        <span class="badge">2018</span>
+                        <span class="categorie">Illustration</span>
+                    </p>
+                    <p>
+                        Série d'illustrations numériques réalisées avec une palette de couleurs audacieuses,
+                        explorant l'identité et l'émotion à travers le portrait.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Travail 3 -->
+            <article class="travail">
+                <img src="images/travail-typographie.webp"
+                    alt="Lettre malayalam stylisée de couleur crème sur fond noir" loading="lazy">
+                <div class="travail-texte">
+                    <h3>36 jours de typographie</h3>
+                    <p class="travail-infos">
+                        <span class="badge">2018</span>
+                        <span class="categorie">Typographie</span>
+                    </p>
+                    <p>
+                        Un projet créatif consistant à explorer et styliser les caractères de la typographie
+                        malayalam à travers une série de visuels graphiques.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <!-- ===== Section 4 : Contact ===== -->
+        <section class="contact" id="contact">
+            <h2>Me contacter</h2>
+
+            <div class="contact-grille">
+                <!-- Colonne gauche : informations -->
+                <div class="contact-infos">
+                    <h3>Parlons-en</h3>
+                    <p>
+                        Vous avez une grande idée ou un projet à développer et besoin d'aide ? Contactez-moi, je
+                        serai ravi d'échanger avec vous et de vous accompagner.
+                    </p>
+
+                    <h3>Email</h3>
+                    <p><a href="mailto:beebs@gmail.com">beebs@gmail.com</a></p>
+
+                    <h3>Réseaux sociaux</h3>
+                    <ul class="liste-reseaux">
+                        <li><a href="https://www.instagram.com/">Instagram</a></li>
+                        <li><a href="https://twitter.com/">Twitter</a></li>
+                        <li><a href="https://www.facebook.com/">Facebook</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne droite : formulaire (chaque champ a son label) -->
+                <form class="formulaire" action="#" method="post">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" autocomplete="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <label for="service">Quel service vous intéresse</label>
+                    <select id="service" name="service">
+                        <option value="" selected disabled>Choisissez un type de projet</option>
+                        <option value="identite">Identité visuelle</option>
+                        <option value="ui">Design d'interface (UI)</option>
+                        <option value="illustration">Illustration</option>
+                    </select>
+
+                    <label for="budget">Budget</label>
+                    <select id="budget" name="budget">
+                        <option value="" selected disabled>Choisissez un budget</option>
+                        <option value="petit">Moins de 1 000 €</option>
+                        <option value="moyen">De 1 000 € à 3 000 €</option>
+                        <option value="grand">Plus de 3 000 €</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+
+                    <button class="formulaire-bouton" type="submit">Envoyer</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+    <footer class="pied">
+        <ul class="pied-icones">
+            <li>
+                <a href="https://www.facebook.com/">
+                    <img src="images/icone-facebook.svg" alt="Facebook de Thomas" width="24" height="24">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/">
+                    <img src="images/icone-instagram.svg" alt="Instagram de Thomas" width="24" height="24">
+                </a>
+            </li>
+            <li>
+                <a href="https://twitter.com/">
+                    <img src="images/icone-twitter.svg" alt="Twitter de Thomas" width="24" height="24">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/">
+                    <img src="images/icone-linkedin.svg" alt="LinkedIn de Thomas" width="24" height="24">
+                </a>
+            </li>
+        </ul>
+        <p class="copyright">Copyright © 2023 Tous droits réservés</p>
+    </footer>
+
+</body>
+
+</html>
