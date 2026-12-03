@@ -2,7 +2,7 @@
 
 Intégration en HTML5 et CSS3 de la maquette Figma du site vitrine de Thomas, graphiste freelance (identité visuelle, UI, illustration).
 
-- **Site en ligne** : *(lien ajouté après la mise en ligne)*
+- **Site en ligne** : https://bethom.alwaysdata.net
 - **Maquette** : Figma, versions ordinateur et mobile
 
 ## Aperçu du contenu
